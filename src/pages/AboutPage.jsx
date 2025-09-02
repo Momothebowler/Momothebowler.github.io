@@ -1,7 +1,7 @@
 // src/components/About.jsx
 import React from 'react';
 import { Link } from 'react-router-dom';
-import useDocumentTitle from './hooks/useDocumentTitle.js';
+import useDocumentTitle from '../hooks/useDocumentTitle.js';
 
 function AboutPage() {
     useDocumentTitle('About - My App');

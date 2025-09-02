@@ -1,9 +1,11 @@
 // src/App.jsx
-import { Routes, Route } from 'react-router-dom';
-import HomePage from './HomePage.jsx';
-import AboutPage from './AboutPage.jsx';
-import Navbar from './Navbar.jsx';
-import Board from "./App2.jsx"
+import { Routes, Route } from "react-router-dom";
+import HomePage from "./pages/HomePage.jsx";
+import AboutPage from "./pages/AboutPage.jsx";
+import Navbar from "./components/Navbar/Navbar.jsx";
+import Board from "./App2.jsx";
+import "./App.css";
+
 function App() {
   return (
     <>
