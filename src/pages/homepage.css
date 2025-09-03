@@ -1,0 +1,19 @@
+.stocks {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+  padding-bottom: 50px;
+}
+
+.listed {
+  display: flex;
+  justify-content: center;
+}
+
+.listed ul {
+  /* This is important to allow the list to be centered */
+  list-style-position: inside;
+  padding: 0;
+  margin: 0;
+}
